@@ -1,18 +1,19 @@
 {
-  "name": "vaex",
-  "version": "1.0.0",
-  "title": "مكتبة vaex للغة APL",
-  "description": "تحليل البيانات الضخمة خارج الذاكرة. كلمات عربية للغة APL تلف حزمة vaex.",
-  "entry": "vaex_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vaex"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vaex"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vaex"
+ "name": "vaex",
+ "version": "1.0.0",
+ "title": "مكتبة vaex للغة APL",
+ "description": "تحليل البيانات الضخمة خارج الذاكرة. كلمات عربية للغة APL تلف حزمة vaex.",
+ "entry": "vaex_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vaex"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vaex"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vaex",
+ "package": "vaex"
 }
